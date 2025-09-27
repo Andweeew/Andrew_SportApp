@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors -->
+    <color name="sporty_blue">#2196F3</color>
+    <color name="deep_blue">#1976D2</color>
+
+    <!-- Secondary colors -->
+    <color name="energetic_orange">#FF9800</color>
+    <color name="dark_orange">#F57C00</color>
+
+    <!-- Neutral colors -->
+    <color name="light_gray_background">#F5F5F5</color>
+
+    <!-- Semantic colors -->
+    <color name="error_red">#F44336</color>
+</resources>
